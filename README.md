@@ -19,7 +19,20 @@ I’m a full-stack engineer based in France. I work on .NET APIs, React interfac
 ### Public work
 
 <!-- activity:start -->
-[Browse my repositories](https://github.com/Falsigo?tab=repositories)
+
+[Browse my repositories](https://github.com/falsigo?tab=repositories)
+
+### GitHub activity
+
+**168 contributions** · 2026-07-19 to 2027-01-01
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+  <img alt="Weekly contributions, oldest to newest, including the current week" src="./assets/activity-dark.svg" width="100%" />
+</picture>
+</div>
 <!-- activity:end -->
 
 ---
